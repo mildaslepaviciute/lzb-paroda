@@ -1,0 +1,222 @@
+# Puslapio turinys. Tekstai – patvirtinti užsakovės (2026-11-24), netaisyti.
+# Nuotraukų failai imami iš media/nuotraukos, logotipai – iš media/logotipai.
+# Pop-up objektai (vilos, vietos ir pan.) – atskiri failai content/objektai/*.md,
+# čia į juos rodoma pagal "objektas: <failo vardas be .md>".
+
+meta:
+  title: Šabo stalas vietos žydų istorijai atminti
+  description: >-
+    Pristatome virtualią parodą „Šabo stalas vietos žydų istorijai atminti“ – tai dvejus metus trukusio projekto „Holokausto vaikai: Lietuvos istorijos šešėlių apšvietimas“ atspindys ir gyvas rezultatas.
+  url: https://paroda.lzb.lt/
+  og_nuotrauka: H1__DSC05795.jpg
+
+ui:
+  placiau: Plačiau
+  uzdaryti: Uždaryti
+  ankstesne: Ankstesnė nuotrauka
+  kita: Kita nuotrauka
+  meniu: Meniu
+  i_turini: Pereiti prie turinio
+
+nav:
+  logotipas: paroda.lzb.lt
+  punktai:
+    - tekstas: Paroda
+      href: "#paroda"
+    - tekstas: Akimirkos
+      href: "#akimirkos"
+    - tekstas: Vietos
+      href: "#vietos"
+    - tekstas: Apie projektą
+      href: "#apie"
+
+hero:
+  pavadinimas: Šabo stalas vietos žydų istorijai atminti
+  ivadas: >-
+    Sveiki atvykę į virtualią erdvę, čia pažinimas ir atmintis susitinka su šiuolaikine jaunosios kartos kūryba. Pristatome virtualią parodą „Šabo stalas vietos žydų istorijai atminti“ – tai dvejus metus trukusio projekto „Holokausto vaikai: Lietuvos istorijos šešėlių apšvietimas“ atspindys ir gyvas rezultatas.
+  smulkiai:
+    - Keramika · Tekstilė · Palangos žydiškos vilos
+    - "Fotografijos: Gabrielius Jakimavičius"
+  nuotrauka:
+    failas: H1__DSC05795.jpg
+    alt: Rankomis marginta Šabo staltiesė su žvakių, chalos ir granatų motyvais prie jūros
+  projekto_tekstas: Šioje parodoje pristatomas specialus Gabrieliaus Jakimavičiaus foto projektas bei keliasdešimt jautrių, prasmingų akimirkų, užfiksuotų ir sukurtų jaunų žmonių akimis, sąmone, protu bei įkvėpimu. Jaunuoliai, remdamiesi istorinėmis paskaitomis bei ekskursijomis po Vilniaus ir Palangos žydų bendruomenių pėdsakus, ieškojo jungčių tarp praeities atminties ir šiuolaikinės erdvės.
+  objektas: kudirku-vila
+
+judanti_eilute: Šabo stalas vietos žydų istorijai atminti · Palanga · keramika · tekstilė · žydiškos vilos · paveldas
+
+# Pagrindinė galerija B1–B10. Išdėstymas (asimetriškas tinklelis) aprašytas CSS
+# pagal eilės numerį; papildomos nuotraukos išsirikiuoja paprastu dviejų stulpelių ritmu.
+galerija:
+  tekstas: Po keramikos bei tekstilės dirbtuvių gimė modernūs Šabo stalo atributai, rankomis margintos Šabato staltiesės, išskirtinės chalos užklotėlės, unikalios Šabo duonos (chalos) lėkštės, kiti tradiciniai ir kūrybiški Šabo stalo elementai.
+  elektrine: elektrine
+  nuotraukos:
+    - failas: B01__DSC05710.jpg
+      alt: Rankomis lipdyta keraminė lėkštė su granato reljefu ant oranžinės staltiesės
+    - failas: B02__P9195110.jpg
+      alt: Balta staltiesė su mėlynomis žuvimis ant medinės statinės
+    - failas: B03__DSC05859.jpg
+      alt: Keraminė lėkštė su chamsos ženklu ir puodeliai ant palangės
+    - failas: B04__DSC05655.jpg
+      alt: Keraminė lėkštė su granatais ir dubenėlis ant marginta staltiese uždengto stalo
+    - failas: B05__DSC05844.jpg
+      alt: Rožinė staltiesė su žvakių ir chalos atspaudais ant suolo verandoje
+    - failas: B06__DSC05749.jpg
+      alt: Keraminė lėkštė su granatu, iškelta prieš jūrą
+    - failas: B07__DSC09410.jpg
+      alt: Juoda chalos užklotėlė su mėlynomis žuvimis
+    - failas: B08__DSC09392.jpg
+      alt: Keraminės lėkštės, dubenėliai ir obuoliai ant oranžinės staltiesės
+    - failas: B09__DSC09411.jpg
+      alt: Juoda užklotėlė su žuvimis ant obels šakos
+    - failas: B10__DSC05863.jpg
+      alt: Marginta keraminė lėkštė ant baltos betoninės vazos prie vilos durų
+
+atminties_sodas:
+  objektas: atminties-sodas
+
+intarpas:
+  antraste: Kas būtų, jeigu būtų?
+  citata: >-
+    „Ši paroda – tai ne tik meno kūrinių ekspozicija. Tai gilus atsakymo paieškų procesas į klausimą: kas būtų, jeigu būtų? Tai prisiminimas apie tai, ką prarado visa Lietuvos visuomenė, ir vizija, kaip ši gyvybinga kultūra galėtų atrodyti mūsų kasdienybėje šiandien. Kviečiame patirti šį atminties ir vilties dialogą per jaunųjų kūrėjų prizmę.“
+
+# Savaime slenkanti juosta. Parašą galima pridėti bet kuriai nuotraukai (parasas: ...).
+akimirkos:
+  antraste: Parodų akimirkos
+  nuotraukos:
+    - failas: C09__20260916_125224258_iOS.jpg
+      parasas: Šabo stalas
+      alt: Šabo stalas iš viršaus – keraminės lėkštės, granatas ir chala
+    - failas: C01__DSC_0004.jpg
+      alt: Ilgas parodos stalas su keraminėmis lėkštėmis
+    - failas: C02__DSC_0036.jpg
+      alt: Pranešėja kalba moksleiviams parodos metu
+    - failas: C03__DSC_0161.jpg
+      alt: Šabo stalas su keraminėmis lėkštėmis ir granatais
+    - failas: C04__DSC_0065.jpg
+      alt: Pokalbis parodos metu
+    - failas: C05__DSC_0168.jpg
+      alt: Granatai keraminėje lėkštėje
+    - failas: C06__DSC_0007.jpg
+      alt: Keraminės lėkštės ant parodos stalo
+    - failas: C07__DSC_0093.jpg
+      alt: Pranešėja kalba parodos metu
+    - failas: C08__P9165062.jpg
+      alt: Chala, beigeliai ir granatai ant Šabo stalo
+    - failas: C10__20260916_142929106_iOS.jpg
+      parasas: Šabo stalas
+      alt: Keraminės lėkštės ir užrašas hebrajų kalba ant staltiesės
+
+sabas:
+  objektas: sabo-sventimas
+
+paroda_keliavo:
+  antraste: Paroda keliavo
+  vietos:
+    - vieta: Pabradė
+      data: 2026-09-16
+      url: https://www.facebook.com/events/1725484198683446
+    - vieta: Vilnius
+      data: 2026-09-30
+      url: https://www.facebook.com/events/2335702723631622
+    - vieta: Palanga – paroda ir virtualios parodos pristatymas
+      data: 2026-12-04
+
+vila:
+  objektas: vila-mahorta
+  be_teksto:
+    failas: X1__P9195096.jpg
+    alt: Keraminė žuvelė ant jūros kranto smėlio
+
+kapines:
+  objektas: senosios-kapines
+
+paveldas:
+  antraste: Paveldo pažinimas
+  poantraste: Maža statiška galerija iš projekto veiklų.
+  nuotraukos:
+    - failas: E01__IMG-20251207-WA0014.jpg
+      alt: Moksleiviai prie skulptūros ekskursijos metu
+    - failas: E02__IMG-20251207-WA0011.jpg
+      alt: Istorinis interjeras su stalu ir indais
+    - failas: E03__evz10.jpg
+      alt: Ekskursijos dalyviai mieste, nespalvota nuotrauka
+
+# Tempiama / braukiama galerija. Be parašų.
+bendruomene:
+  antraste: Bendruomenė ir užkulisiai
+  nuotraukos:
+    - failas: E04__evz2.jpg
+      alt: Bendra projekto dalyvių nuotrauka
+    - failas: E09__20260918_172624212_iOS.jpg
+      alt: Tradiciniai žydų virtuvės patiekalai ant stalo
+    - failas: E05__evz3.jpg
+      alt: Vaišinimas chala
+    - failas: E06__evz11.jpg
+      alt: Jaunuolis su kipa prie stalo
+    - failas: E07__evz7.jpg
+      alt: Dalyviai užsiėmime tamsioje erdvėje
+    - failas: E08__evz5.jpg
+      alt: Moksleiviai istoriniame pastate
+    - failas: E10__20260919_081155752_iOS.jpg
+      alt: Filmavimas lauke
+    - failas: E11__20260919_070354195_iOS.jpg
+      alt: Dalyviai lauke prie informacinio stendo
+
+zudyniu_vieta:
+  objektas: zudyniu-vieta
+
+apie:
+  antraste: Apie projektą
+  poantraste: >-
+    „Holokausto vaikai: Lietuvos istorijos šešėlių apšvietimas“
+  objektas: projekto-aprasymas
+  rodomu_pastraipu: 2
+  mygtukas: Skaityti visą projekto aprašymą
+  autoriai: "Idėjos autoriai: Gabrielius Jakimavičius, Dovilė Rūkaitė, Kasparas Kerbedis"
+  nuorodos:
+    - tekstas: Projekto podkastai Spotify
+      url: https://open.spotify.com/show/2nBGW7IvPLKZKUHbUVzwk7
+
+partneriai:
+  antraste: Partneriai
+  sarasas:
+    - Lietuvos žydų (litvakų) bendruomenė (pagrindinis organizatorius)
+    - Palangos žydų bendruomenė
+    - Palangos gintaro muziejus / Palangos Jono Šliūpo muziejus
+    - Vilniaus Šolomo Aleichemo ORT gimnazija
+    - Romų visuomenės centras
+  # LAIKINAS_* – laikini logotipai; gavus originalus pakeisti failą ir šį įrašą.
+  logotipai:
+    - failas: LZB.png
+      pavadinimas: Lietuvos žydų (litvakų) bendruomenė
+    - failas: Padek_pritapti.png
+      pavadinimas: Padėk pritapti
+    - failas: ORT_gimnazija.png
+      pavadinimas: Vilniaus Šolomo Aleichemo ORT gimnazija
+    - failas: LAIKINAS_Palangos_zydu_bendruomene.png
+      pavadinimas: Palangos žydų bendruomenė
+    - failas: LAIKINAS_Jono_Sliupo_muziejus.png
+      pavadinimas: Palangos Jono Šliūpo muziejus
+      platus: true
+    - failas: EVZ_EN.png
+      pavadinimas: EVZ Foundation
+      platus: true
+  finansavimas:
+    - The project was supported by the EVZ Foundation.
+    - This publication does not represent the opinion of the EVZ Foundation. The author bears responsibility for any statements contained herein.
+  finansavimo_nuoroda:
+    tekstas: EVZ programa „Local History“
+    url: https://www.stiftung-evz.de/en/what-we-support/localhistory/
+
+porauste:
+  teises: © 2026 Lietuvos žydų (litvakų) bendruomenė
+  nuorodos:
+    - tekstas: Facebook
+      url: https://www.facebook.com/beigeliukrautuvele
+    - tekstas: "#holokaustovaikai"
+      url: https://www.facebook.com/hashtag/holokaustovaikai
+    - tekstas: Spotify
+      url: https://open.spotify.com/show/2nBGW7IvPLKZKUHbUVzwk7
+    - tekstas: Grįžti į lzb.lt
+      url: https://www.lzb.lt
