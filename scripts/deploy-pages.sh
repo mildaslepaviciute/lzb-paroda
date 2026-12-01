@@ -19,5 +19,6 @@ cd "$tmp"
 git init -q -b gh-pages
 git add -A
 git -c user.name="$name" -c user.email="$email" commit -q -m "Peržiūra $(date '+%Y-%m-%d %H:%M')"
-git -c core.sshCommand="$ssh_cmd" push -q -f "$remote" gh-pages
+# http.postBuffer: per HTTPS ~30 MB push'as su numatytu 1 MB buferiu nutrūksta („remote end hung up unexpectedly“)
+git -c core.sshCommand="$ssh_cmd" -c http.postBuffer=524288000 push -q -f "$remote" gh-pages
 echo "Įkelta į gh-pages. Peržiūra atsinaujina per ~1 min."
