@@ -147,6 +147,22 @@ for (const l of page.partneriai.logotipai) {
   logos.push({ ...l, src: `assets/img/${name}.webp`, w: m.width, h: m.height });
 }
 
+// Antraštės logotipas (permatomas fonas, todėl be „multiply“ kaip partnerių logotipams)
+async function headerLogo(file, name) {
+  const src = P('media/logotipai', file);
+  if (!existsSync(src)) throw new Error(`Nerastas logotipas: media/logotipai/${file}`);
+  const out = join(OUT_IMG, `${name}.webp`);
+  if (!existsSync(out) || statSync(out).mtimeMs < Math.max(statSync(src).mtimeMs, statSync(fileURLToPath(import.meta.url)).mtimeMs)) {
+    await sharp(src).trim({ threshold: 1 }).resize({ height: 168, withoutEnlargement: true })
+      .webp({ lossless: true, effort: 6 }).toFile(out);
+  }
+  usedImageFiles.add(`${name}.webp`);
+  const m = await sharp(out).metadata();
+  return { src: `assets/img/${name}.webp`, w: m.width, h: m.height };
+}
+const navLogo = await headerLogo(page.nav.logotipas.failas, 'logo-header');
+const navLogoDark = page.nav.logotipas.failas_tamsiam ? await headerLogo(page.nav.logotipas.failas_tamsiam, 'logo-header-tamsiam') : null;
+
 // OG nuotrauka ir ikonėlės
 const ogSrc = P('media/nuotraukos', page.meta.og_nuotrauka);
 await sharp(ogSrc).rotate().resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 82, mozjpeg: true }).toFile(P('dist/assets/og.jpg'));
@@ -162,7 +178,10 @@ const headerHtml = `
 <a class="skip" href="#turinys">${esc(page.ui.i_turini)}</a>
 <header class="site-header" data-header>
   <div class="wrap site-header__inner">
-    <a class="logo" href="#top">${esc(page.nav.logotipas)}</a>
+    <a class="logo" href="#top">
+      <img class="logo__img" src="${navLogo.src}" width="${navLogo.w}" height="${navLogo.h}" alt="${esc(page.nav.logotipas.alt)}">${navLogoDark ? `
+      <img class="logo__img logo__img--dark" src="${navLogoDark.src}" width="${navLogoDark.w}" height="${navLogoDark.h}" alt="" aria-hidden="true">` : ''}
+    </a>
     <nav class="nav" aria-label="Pagrindinė navigacija">
       <ul class="nav__list">
         ${page.nav.punktai.map(n => `<li><a class="nav__link" href="${esc(n.href)}">${esc(n.tekstas)}</a></li>`).join('\n        ')}
@@ -380,7 +399,7 @@ const aboutHtml = `
   <div class="wrap grid about__grid">
     <div class="about__main" data-reveal>
       <h2 class="h-section h-section--lg" id="h-apie">${esc(ap.antraste)}</h2>
-      <p class="sub">${esc(ap.poantraste)}</p>
+      <p class="about__project">${tie(ap.poantraste)}</p>
       <div class="about__lead">
         ${firstParagraphs(apObj.body, ap.rodomu_pastraipu).map(t => `<p>${mdInline(t)}</p>`).join('\n        ')}
       </div>

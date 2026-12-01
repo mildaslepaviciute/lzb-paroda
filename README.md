@@ -50,6 +50,9 @@ ir pridėti eilutę atitinkamame `puslapis.yml` sąraše (`failas`, `alt`, nebū
 **Logotipai:** `LAIKINAS_*` failai – laikini. Gavus originalus, įdėti juos į `media/logotipai/`
 ir pakeisti failo vardą `puslapis.yml` → `partneriai.logotipai`.
 
+**Antraštės logotipas:** `puslapis.yml` → `nav.logotipas` (LZB horizontalus iš lzb.lt).
+`failas_tamsiam` – ta pati versija baltu tekstu, rodoma atidarius mobilųjį meniu (juodas fonas).
+
 ## Pastabos
 
 - Tekstai – patvirtinti užsakovės, netaisyti. `alt` aprašymai (neregintiesiems, puslapyje nematomi)

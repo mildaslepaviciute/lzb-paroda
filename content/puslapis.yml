@@ -19,7 +19,12 @@ ui:
   i_turini: Pereiti prie turinio
 
 nav:
-  logotipas: paroda.lzb.lt
+  # Logotipas iš lzb.lt (LT horizontali versija). „tamsiam“ – ta pati, tik tekstas baltas:
+  # rodoma ant juodo mobiliojo meniu fono.
+  logotipas:
+    failas: LZB_horizontalus.png
+    failas_tamsiam: LZB_horizontalus_tamsiam.png
+    alt: Lietuvos žydų (litvakų) bendruomenė
   punktai:
     - tekstas: Paroda
       href: "#paroda"

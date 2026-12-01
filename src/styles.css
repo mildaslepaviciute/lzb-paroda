@@ -107,7 +107,10 @@ figure > .caption { margin-top: .7rem; }
 .site-header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .site-header.is-scrolled { background: rgba(255, 255, 255, .9); -webkit-backdrop-filter: saturate(1.4) blur(12px); backdrop-filter: saturate(1.4) blur(12px); box-shadow: 0 1px 0 var(--c-line); }
 .site-header.is-hidden:not(.is-open) { transform: translateY(-100%); box-shadow: none; }
-.logo { font-size: .9375rem; letter-spacing: .01em; text-decoration: none; color: var(--c-ink); position: relative; z-index: 2; }
+.logo { display: block; flex: none; position: relative; z-index: 2; line-height: 0; }
+.logo__img { height: 52px; width: auto; transition: opacity .45s var(--ease); }
+.logo__img--dark { position: absolute; left: 0; top: 0; opacity: 0; }
+@media (max-width: 767px) { .logo__img { height: 42px; } }
 .nav__list { display: flex; gap: clamp(1.25rem, 2.4vw, 2.5rem); }
 .nav__link { position: relative; font-size: .9375rem; text-decoration: none; color: var(--c-ink); padding: 6px 0; }
 .nav__link::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .45s var(--ease); }
@@ -129,7 +132,9 @@ figure > .caption { margin-top: .7rem; }
     opacity: 0; visibility: hidden; transition: opacity .45s var(--ease), visibility 0s .45s;
   }
   .is-open .mobile-nav { opacity: 1; visibility: visible; transition: opacity .45s var(--ease); }
-  .is-open .logo, .is-open .nav-toggle { color: #fff; }
+  .is-open .nav-toggle { color: #fff; }
+  .is-open .logo__img { opacity: 0; }
+  .is-open .logo__img--dark { opacity: 1; }
   .site-header.is-open { background: transparent; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
   .mobile-nav__list { width: 100%; }
   .mobile-nav__link {
@@ -154,7 +159,8 @@ figure > .caption { margin-top: .7rem; }
   transition: opacity .4s var(--ease), transform .4s var(--ease);
 }
 .media:hover .media__more, .media:focus-visible .media__more { opacity: 1; transform: none; }
-@media (hover: none) { .media__more { opacity: 1; transform: none; } }
+/* Telefone ir lietimo ekranuose „Plačiau“ matomas visada (hover nėra) */
+@media (hover: none), (pointer: coarse), (max-width: 899px) { .media__more { opacity: 1; transform: none; } }
 
 /* ---------- Atsiradimo animacijos ---------- */
 .js [data-reveal] { opacity: 0; transform: translate3d(0, 32px, 0); transition: opacity 1s var(--ease) var(--d, 0s), transform 1.2s var(--ease) var(--d, 0s); }
@@ -314,6 +320,7 @@ figure > .caption { margin-top: .7rem; }
 .about { margin-top: var(--section); padding-block: var(--section) clamp(80px, 8vw, 140px); background: var(--c-paper); }
 .about__grid { align-items: start; row-gap: 4rem; }
 .about__main { grid-column: 1 / 7; }
+.about__project { margin-top: .7em; max-width: 30em; font-family: var(--f-text-serif); font-size: clamp(1.125rem, 1.4vw, 1.4375rem); line-height: 1.4; letter-spacing: -.01em; color: var(--c-ink); }
 .about__lead { margin-top: clamp(24px, 2.4vw, 36px); font-size: clamp(1.0625rem, 1.35vw, 1.3125rem); line-height: 1.55; color: var(--c-text); }
 .about__lead p + p { margin-top: 1em; }
 .about__authors { margin-top: 2.4rem; }
@@ -397,7 +404,8 @@ figure > .caption { margin-top: .7rem; }
   .popup__scroll { display: block; overflow-y: auto; overscroll-behavior: contain; }
   .popup__media { padding: 0; gap: 0; background: var(--c-paper); }
   .popup__media--multi { flex-direction: row; align-items: flex-start; gap: 2px; }
-  .popup__figure { flex: 1 1 0; }
+  /* Stulpelyje figūra ima turinio aukštį (su flex-basis 0 susitraukdavo iki 0 ir nuotrauka užlįsdavo ant teksto) */
+  .popup__figure, .popup__frame { flex: none; }
   .popup__media--multi .popup__figure { flex: var(--ar, 1) 1 0; }
   .popup__frame img { height: auto; max-height: 62vh; object-fit: cover; }
   .popup__figure .caption { margin: .5rem var(--gutter) .75rem; text-align: left; }
